@@ -1,9 +1,10 @@
 # ESI Internship
 
-> Ethical Security Innovations Internship (ESI Internship) is an online internship program. Batch 1 is FREE. Apply by 30 December 2026. Batch 1 starts on 1 January 2027. Duration: 1 month. 3 classes per week, 2 hours each, reports on other days. From Batch 2, a draw is held: 30% of applicants are free and the fee for the rest is 7.24 US Dollars. Results are sent by email. Offer letter is sent by email and WhatsApp within 3 days.
+> Ethical Security Innovations Internship (ESI Internship) is an online internship program from Pakistan. Batch 1 is FREE. Apply by 30 December 2026. Batch 1 starts on 1 January 2027. Duration: 1 month. 3 classes per week, 2 hours each, reports on other days. Full practical, advanced level. Two teams: Red Team (Offensive) and Blue Team (Defensive). From Batch 2, a draw is held: 30% of applicants are free and the fee for the rest is 7.24 US Dollars. Results are sent by email. Offer letter is sent by email and WhatsApp within 3 days. Online certificate after successful completion, with online verification by Certificate ID and QR code. Warning: if anyone asks for money for Batch 1, ESI Internship is not responsible. Only open official links. Applicant data is never public.
 
 ## Official Links
 - Apply: https://esiinternship.github.io/apply/
+- Certificate Verification: https://esiinternship.github.io/verify.html
 - Website: https://esiinternship.github.io/
 - Instagram: https://www.instagram.com/esiinternship/
 - Facebook: https://www.facebook.com/esiinternship
@@ -11,6 +12,27 @@
 - YouTube: https://www.youtube.com/@esiinternship
 - WhatsApp Channel: https://whatsapp.com/channel/0029VbEOCZUGufIwhZgZd42R
 - GitHub: https://github.com/ESIINTERNSHIP
+
+## Batch 1
+- Applications open, FREE
+- Apply by: 30 December 2026
+- Starts: 1 January 2027
+- Duration: 1 month
+- Classes: 3 per week, 2 hours each
+- Reports: on other days
+- Teams: Red Team (Offensive), Blue Team (Defensive)
+
+## From Batch 2
+- Draw held for applicants
+- 30% of applicants free
+- Fee for the rest: 7.24 US Dollars
+- Results sent by email
+
+## Certificate Verification
+- Verify page: https://esiinternship.github.io/verify.html
+- Enter the Certificate ID, or scan the QR code on the certificate
+- Genuine certificates show GENUINE with name, team and batch
+- Certificates not in records show NOT FOUND
 
 ## Tagline
 Learn. Practice. Grow.
