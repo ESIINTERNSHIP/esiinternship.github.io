@@ -34,5 +34,9 @@
 - Genuine certificates show GENUINE with name, team and batch
 - Certificates not in records show NOT FOUND
 
+## Contact
+
+- Email: ethicalsecurityinternship@gmail.com
+
 ## Tagline
 Learn. Practice. Grow.
